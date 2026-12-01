@@ -15,6 +15,7 @@ A structured knowledge base for preparing for technical writer interviews.
 - [09 — Technical writing workflows](09-technical-writing-workflows/README.md)
 - [10 — Interview questions and practice](10-interview-questions-and-practice/README.md)
 - [11 — Documentation English](11-documentation-english/README.md)
+- [12 — Документация по ГОСТ](12-gost-documentation/README.md)
 
 ## Format
 
@@ -33,6 +34,8 @@ answers are frameworks: use genuine experience, not invented achievements.
 в «Подробнее». В ответах об опыте подставляй только реальные случаи.
 
 The Documentation English section contains phrase tables, sentence patterns, and review exercises based on translation practice. Its README links to each guide.
+
+Section 12 contains 20 Russian-only interview questions on GOST documentation, with short answers and detailed explanations.
 
 ## Review Notes
 
